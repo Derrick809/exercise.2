@@ -1,0 +1,21 @@
+           Tech-Stack Documentation
+Category	Technology / Library	Purpose
+Markup	HTML5	Structure and semantic markup
+Styling	CSS3 / Flexbox / Grid	Layout, responsiveness, and animations
+Scripting	JavaScript (ES6+)	DOM manipulation, event handling, API calls
+Optional UI	React.js	Component-based structure and state management
+API	TMDB API	Fetch movies, posters, ratings, descriptions
+Build Tools	Vite / npm	Development server, build & package management
+5.1 Color Palette
+
+Dark background: #141414
+
+Accent color: #E50914
+
+Text color: #FFFFFF / #B3B3B3
+
+5.2 Fonts
+
+Primary: Helvetica / Arial / Sans-serif
+
+Secondary: Movie titles bolded for emphasis

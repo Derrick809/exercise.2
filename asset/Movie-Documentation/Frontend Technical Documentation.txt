@@ -1,0 +1,21 @@
+                 Frontend Technical Documentation
+
+Component Details
+Component	Purpose	Technologies Used
+Navbar	Logo, search bar, sticky navigation	HTML/CSS/JS/React
+Banner	Hero section with featured movie	HTML/CSS/JS/React
+MovieRow	Horizontal scrollable movie cards	HTML/CSS/JS/React
+Footer	Footer with links and disclaimer	HTML/CSS
+Search Logic	Filter movies based on user input	JavaScript
+2.3 API Integration
+
+API: TMDB (The Movie Database)
+
+Endpoint Example:
+fetch(`https://api.themoviedb.org/3/trending/movie/week?api_key=${API_KEY}`)
+  .then(res => res.json())
+  .then(data => displayMovies(data.results));
+
+
+Environment variables used to secure API keys:
+VITE_TMDB_API_KEY=your_api_key

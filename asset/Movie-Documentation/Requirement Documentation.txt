@@ -1,0 +1,22 @@
+         Requirement Documentation
+4.1 Functional Requirements
+
+Display trending, top-rated, and popular movies
+
+Show featured movie in Hero Banner
+
+Enable search by movie title
+
+Smooth horizontal scroll for movie rows
+
+Responsive design for mobile, tablet, and desktop
+
+4.2 Non-Functional Requirements
+
+Fast loading times (<2s)
+
+Dark theme with smooth transitions
+
+Component-based architecture for easy maintenance
+
+Modular JavaScript or React.js code

@@ -1,0 +1,36 @@
+          Architectural Design
+1.1 Overview
+
+Derry Movie Box is a frontend web application designed to mimic a Netflix-style landing page.
+The architecture follows a component-based approach (especially if React is used) and separates concerns into:
+
+Presentation Layer – UI: HTML & CSS
+
+Logic Layer – JavaScript: DOM manipulation, API integration
+
+Optional Component Layer – React.js for modular components
+
+1.2 Structure Diagram
+User
+ │
+ ▼
+Browser (HTML/CSS/JS)
+ │
+ ├─ Navbar Component
+ ├─ Banner Component
+ ├─ MovieRow / Sections Component
+ ├─ Search Functionality
+ └─ Footer Component
+
+
+Each component can be pure HTML/CSS/JS or a React component.
+
+1.3 Data Flow
+
+Fetch movie data from TMDB API (or static JSON fallback)
+
+Populate MovieRow sections dynamically
+
+Display Hero Banner with featured movie
+
+Handle user interactions (search, hover, scroll)

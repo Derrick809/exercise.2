@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derry Movie Box - Stream Your Favorite Movies</title>
+    <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-icon">▶</span>
+                <span class="logo-text">Derry Movie Box</span>
+            </div>
+            
+            <div class="navbar-search">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Search movies..."
+                >
+                <button class="search-btn" id="searchBtn">
+                    <span>🔍</span>
+                </button>
+            </div>
+
+            <div class="navbar-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#trending" class="nav-link">Trending</a>
+                <button class="btn btn-nav-secondary" id="signInBtn">Sign In</button>
+                <button class="btn btn-nav-primary" id="signUpBtn">Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner" id="heroBanner" style="background-image: url('asset/movie-image/download.jpg');">
+        <div class="hero-content">
+            <h1 class="hero-title" id="heroTitle">Welcome to Derry Movie Box</h1>
+            <p class="hero-description" id="heroDescription">
+                Discover amazing movies and enjoy unlimited entertainment
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="playBtn">▶ Play Now</button>
+                <button class="btn btn-secondary" id="infoBtn">ⓘ More Info</button>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <img class="hero-image" id="heroImage" src="asset/movie-image/download.jpg" alt="Featured Movie">
+    </section>
+
+    <!-- Main Content -->
+    <main class="content-container">
+        <!-- Trending Movies -->
+        <section class="movie-section" id="trending">
+            <div class="trending-header">
+                <h2 class="section-title">🔥 Trending Now</h2>
+                <div class="trending-decorations">
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/Titanic%203D.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/Hit%20The%20_Follow%20_👆🏻_%20It%27s%20free%20😉.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/download%20%281%29.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/download%20%282%29.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/download%20%283%29.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/download%20%284%29.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/download%20%285%29.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/download.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/images%20%281%29.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/images%20%282%29.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/images%20%283%29.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/images%20%284%29.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/images%20%285%29.jpg')"></div>
+                    <div class="trending-card" style="background-image: url('asset/trending%20now/images.jpg')"></div>
+                </div>
+            </div>
+            <div class="movie-row" id="trendingRow">
+                <div class="loading-skeleton">Loading movies...</div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <h2 class="section-title">❓ Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span class="faq-icon">+</span>
+                        <h3>What is Derry Movie Box?</h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Derry Movie Box is a modern streaming platform that brings you the latest and greatest movies. Explore trending titles, discover new favorites, and enjoy unlimited entertainment with our extensive movie collection.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span class="faq-icon">+</span>
+                        <h3>How do I create an account?</h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Click the "Sign Up" button in the top right corner of the page. Fill in your email, create a password, and you'll be ready to start streaming immediately. It takes less than 2 minutes!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span class="faq-icon">+</span>
+                        <h3>Can I watch movies offline?</h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Currently, all movies require an active internet connection to stream. We're working on adding offline viewing capabilities in future updates. Stay tuned!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span class="faq-icon">+</span>
+                        <h3>How often is the movie collection updated?</h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our movie collection is updated weekly with new releases and trending titles. We continuously add fresh content to ensure you always have something new to watch!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span class="faq-icon">+</span>
+                        <h3>What devices are supported?</h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Derry Movie Box works on all modern devices including desktop computers, tablets, and smartphones. You can use Chrome, Firefox, Safari, or Edge for the best experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Movies -->
+        <section class="movie-section" id="popular">
+            <h2 class="section-title">⭐ Popular</h2>
+            <div class="movie-row" id="popularRow">
+                <div class="loading-skeleton">Loading movies...</div>
+            </div>
+        </section>
+
+        <!-- Search Results -->
+        <section class="movie-section" id="searchResults" style="display: none;">
+            <h2 class="section-title">Search Results</h2>
+            <div class="movie-grid" id="searchResultsGrid">
+                <div class="loading-skeleton">No results found</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About</h4>
+                <p>Derry Movie Box is a Netflix-style streaming platform built with passion for movie enthusiasts.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#trending">Trending</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Data Source</h4>
+                <p>Movies provided by <a href="https://www.themoviedb.org/" target="_blank">The Movie Database (TMDB)</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Derry Movie Box. All rights reserved.</p>
+            <p>Note: This is a demonstration project. All movie data is sourced from TMDB.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Movie Details -->
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div class="modal-header">
+                <img class="modal-poster" id="modalPoster" src="" alt="">
+            </div>
+            <div class="modal-body">
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="modal-rating" id="modalRating"></p>
+                <p class="modal-description" id="modalDescription"></p>
+                <div class="modal-info">
+                    <div class="info-item">
+                        <span class="info-label">Release Date:</span>
+                        <span class="info-value" id="modalReleaseDate"></span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Rating:</span>
+                        <span class="info-value" id="modalVoteAverage"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign In Modal -->
+    <div class="modal" id="signInModal">
+        <div class="auth-modal-content">
+            <span class="close-modal" id="closeSignIn">&times;</span>
+            <div class="auth-container">
+                <h2 class="auth-title">Sign In</h2>
+                <p class="auth-subtitle">Access your Derry Movie Box account</p>
+                <form class="auth-form" id="signInForm">
+                    <div class="form-group">
+                        <label for="signInEmail">Email Address</label>
+                        <input type="email" id="signInEmail" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signInPassword">Password</label>
+                        <input type="password" id="signInPassword" placeholder="Enter your password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Sign In</button>
+                </form>
+                <p class="auth-link">Don't have an account? <a href="#" onclick="switchToSignUp(event)">Sign Up</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div class="modal" id="signUpModal">
+        <div class="auth-modal-content">
+            <span class="close-modal" id="closeSignUp">&times;</span>
+            <div class="auth-container">
+                <h2 class="auth-title">Create Account</h2>
+                <p class="auth-subtitle">Join Derry Movie Box today</p>
+                <form class="auth-form" id="signUpForm">
+                    <div class="form-group">
+                        <label for="signUpEmail">Email Address</label>
+                        <input type="email" id="signUpEmail" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signUpPassword">New Password</label>
+                        <input type="password" id="signUpPassword" placeholder="Create a password (min 8 characters)" minlength="8" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signUpConfirmPassword">Confirm Password</label>
+                        <input type="password" id="signUpConfirmPassword" placeholder="Confirm your password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Sign Up</button>
+                </form>
+                <p class="auth-link">Already have an account? <a href="#" onclick="switchToSignIn(event)">Sign In</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="src/app.js"></script>
+</body>
+</html>

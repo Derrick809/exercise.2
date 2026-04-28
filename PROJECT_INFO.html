@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derry Movie Box - Project Info</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica', 'Arial', sans-serif;
+            background: linear-gradient(135deg, #141414 0%, #1a1a1a 100%);
+            color: #ffffff;
+            line-height: 1.6;
+            padding: 2rem;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(20, 20, 20, 0.8);
+            border: 1px solid rgba(229, 9, 20, 0.2);
+            border-radius: 8px;
+            padding: 3rem;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .logo {
+            font-size: 2rem;
+            color: #E50914;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .tagline {
+            color: #b3b3b3;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+
+        .btn {
+            padding: 0.875rem 2rem;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background-color: #E50914;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #f40612;
+            transform: scale(1.05);
+        }
+
+        .btn-secondary {
+            background-color: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        section h2 {
+            color: #E50914;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #E50914;
+            padding-bottom: 0.75rem;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #E50914;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .feature-card h3 {
+            margin-bottom: 0.75rem;
+            color: #E50914;
+        }
+
+        .feature-card p {
+            color: #b3b3b3;
+            font-size: 0.95rem;
+        }
+
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        @media (max-width: 600px) {
+            .tech-stack {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .tech-item {
+            background: rgba(229, 9, 20, 0.1);
+            padding: 1rem;
+            border-radius: 4px;
+            border: 1px solid rgba(229, 9, 20, 0.3);
+        }
+
+        .tech-item strong {
+            color: #E50914;
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .tech-item span {
+            color: #b3b3b3;
+            font-size: 0.9rem;
+        }
+
+        .file-structure {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 1.5rem;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            white-space: pre;
+            overflow-x: auto;
+            color: #4ade80;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #b3b3b3;
+        }
+
+        .highlight {
+            color: #E50914;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">▶ DERRY MOVIE BOX</div>
+            <h1>Netflix-Style Movie Landing Page</h1>
+            <p class="tagline">A modern, responsive movie streaming platform built with HTML, CSS & JavaScript</p>
+            
+            <div class="cta-buttons">
+                <a href="index.html" class="btn btn-primary">🚀 Launch Application</a>
+                <a href="README.md" class="btn btn-secondary">📖 View Documentation</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>✨ Key Features</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>Netflix Design</h3>
+                    <p>Modern dark theme with Netflix's iconic red accent color and smooth animations</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Responsive Layout</h3>
+                    <p>Fully responsive design optimized for mobile, tablet, and desktop screens</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Real Movie Data</h3>
+                    <p>Integrated with TMDB API to display real trending, popular, and top-rated movies</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Search Function</h3>
+                    <p>Search movies by title with real-time results displayed in a grid layout</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Movie Details</h3>
+                    <p>Click any movie to see detailed information including rating and description</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Smooth Animations</h3>
+                    <p>Beautiful transitions, hover effects, and animations throughout the app</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>🛠️ Tech Stack</h2>
+            <div class="tech-stack">
+                <div class="tech-item">
+                    <strong>HTML5</strong>
+                    <span>Semantic markup and structure</span>
+                </div>
+                <div class="tech-item">
+                    <strong>CSS3</strong>
+                    <span>Flexbox, Grid, & Animations</span>
+                </div>
+                <div class="tech-item">
+                    <strong>JavaScript (ES6+)</strong>
+                    <span>DOM manipulation & API integration</span>
+                </div>
+                <div class="tech-item">
+                    <strong>TMDB API</strong>
+                    <span>Movie data source</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>📁 Project Structure</h2>
+            <div class="file-structure">movie-website/
+├── <span class="highlight">index.html</span>              # Main application
+├── src/
+│   ├── <span class="highlight">app.js</span>               # JavaScript logic
+│   └── <span class="highlight">styles.css</span>           # All styling
+├── asset/
+│   └── Movie-Documentation/    # Documentation
+├── README.md                   # Full documentation
+├── QUICK_START.md              # Quick setup guide
+└── .env.example                # API key template</div>
+        </section>
+
+        <section>
+            <h2>🚀 Quick Start</h2>
+            <ol style="padding-left: 2rem; color: #b3b3b3;">
+                <li style="margin-bottom: 1rem;"><strong style="color: white;">Open the App:</strong> Click "Launch Application" button above or double-click index.html</li>
+                <li style="margin-bottom: 1rem;"><strong style="color: white;">Explore Movies:</strong> Browse Trending, Popular, and Top-Rated sections</li>
+                <li style="margin-bottom: 1rem;"><strong style="color: white;">Search:</strong> Use the search bar to find specific movies</li>
+                <li style="margin-bottom: 1rem;"><strong style="color: white;">View Details:</strong> Click any movie card to see full information</li>
+                <li><strong style="color: white;">Customize:</strong> Edit src/styles.css or src/app.js to customize appearance</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>📊 Features Detail</h2>
+            <ul style="padding-left: 2rem; color: #b3b3b3;">
+                <li style="margin-bottom: 0.75rem;">🔥 <strong>Trending Now</strong> - Most popular movies this week</li>
+                <li style="margin-bottom: 0.75rem;">⭐ <strong>Popular</strong> - Currently popular movies</li>
+                <li style="margin-bottom: 0.75rem;">🏆 <strong>Top Rated</strong> - Highest-rated movies</li>
+                <li style="margin-bottom: 0.75rem;">🎯 <strong>Hero Banner</strong> - Large featured movie with actions</li>
+                <li style="margin-bottom: 0.75rem;">🔍 <strong>Search</strong> - Find movies by title</li>
+                <li style="margin-bottom: 0.75rem;">📱 <strong>Responsive</strong> - Works on all devices</li>
+                <li style="margin-bottom: 0.75rem;">🎨 <strong>Beautiful UI</strong> - Netflix-style design</li>
+                <li>✨ <strong>Animations</strong> - Smooth transitions and effects</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>💾 Color Palette</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                <div style="padding: 1rem; background: #141414; border: 2px solid #E50914; border-radius: 4px;">
+                    <strong>Dark Background</strong><br>
+                    <code style="color: #4ade80;">#141414</code>
+                </div>
+                <div style="padding: 1rem; background: #0f0f0f; border: 2px solid #E50914; border-radius: 4px;">
+                    <strong>Secondary BG</strong><br>
+                    <code style="color: #4ade80;">#0f0f0f</code>
+                </div>
+                <div style="padding: 1rem; background: #E50914; border: 2px solid #E50914; border-radius: 4px;">
+                    <strong>Accent Red</strong><br>
+                    <code style="color: #141414;">#E50914</code>
+                </div>
+                <div style="padding: 1rem; background: #ffffff; color: #141414; border: 2px solid #E50914; border-radius: 4px;">
+                    <strong>Primary Text</strong><br>
+                    <code>#ffffff</code>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>🎬 Built with ❤️ for movie enthusiasts</p>
+            <p style="margin-top: 1rem; font-size: 0.85rem;">Data source: <a href="https://www.themoviedb.org/" style="color: #E50914; text-decoration: none;">The Movie Database (TMDB)</a></p>
+            <p style="margin-top: 0.5rem; font-size: 0.85rem;">© 2026 Derry Movie Box - Educational Project</p>
+        </footer>
+    </div>
+</body>
+</html>
